@@ -1,0 +1,6 @@
+all:
+	gcc rt_monitor.c -o rt_monitor -lpthread
+	gcc logger.c -o logger
+
+clean:
+	rm -f rt_monitor logger temperature_log.csv
